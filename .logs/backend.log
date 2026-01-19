@@ -1,0 +1,238 @@
+
+> hirehub-backend@1.0.0 dev
+> nodemon src/server.js
+
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.2.3] injecting env (19) from src/.env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+ MongoDB connected Sucessfully
+🚀 API running on http://localhost:4000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (19) from src/.env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+ MongoDB connected Sucessfully
+🚀 API running on http://localhost:4000
+[0mPOST /api/auth/register [32m201[0m 603.643 ms - 675[0m
+[0mGET /api/auth/me [32m200[0m 17.064 ms - 232[0m
+[0mGET /api/auth/me [36m304[0m 8.981 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 2.524 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.920 ms - 43[0m
+[0mGET /api/bookings/supplier [32m200[0m 17.113 ms - 2849[0m
+[0mGET /api/auth/me [36m304[0m 31.210 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.284 ms - -[0m
+[0mGET /api/bookings/supplier [36m304[0m 11.879 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 9.960 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 10.859 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 1.121 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.421 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 10.701 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 10.726 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.563 ms - -[0m
+[0mGET /api/bookings/supplier [36m304[0m 10.168 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 11.970 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.669 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.948 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.422 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 11.068 ms - -[0m
+[0mGET /api/products/stats [33m403[0m 0.914 ms - 43[0m
+[0mGET /api/products/mine? [33m403[0m 0.814 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 2.306 ms - 43[0m
+[0mGET /api/products/mine? [33m403[0m 1.392 ms - 43[0m
+[0mGET /api/auth/me [36m304[0m 18.383 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 14.162 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.172 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.031 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.380 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.483 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 11.601 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.641 ms - 43[0m
+[0mGET /api/suppliers/me [33m403[0m 0.551 ms - 43[0m
+[0mGET /api/auth/me [36m304[0m 8.110 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 9.146 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.573 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 18.319 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.922 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.372 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 9.096 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.770 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.369 ms - -[0m
+[0mGET /api/bookings/supplier [36m304[0m 10.886 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.942 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.493 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.567 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.735 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 9.889 ms - -[0m
+[0mPOST /api/auth/login [32m200[0m 584.827 ms - 645[0m
+[0mGET /api/auth/me [32m200[0m 9.364 ms - 194[0m
+[0mGET /api/auth/me [36m304[0m 7.977 ms - -[0m
+[0mGET /api/bookings/mine?tab=new [36m304[0m 7.153 ms - -[0m
+[0mGET /api/bookings/mine?tab=booking [36m304[0m 7.245 ms - -[0m
+[0mGET /api/bookings/mine?tab=completed [36m304[0m 7.108 ms - -[0m
+[0mGET /api/bookings/mine?tab=active [36m304[0m 7.184 ms - -[0m
+[0mGET /api/products/catalog?limit=1 [36m304[0m 8.548 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.069 ms - -[0m
+[0mGET /api/products/catalog?limit=30 [36m304[0m 10.462 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.867 ms - -[0m
+[0mGET /api/products/catalog?limit=30 [36m304[0m 9.021 ms - -[0m
+[0mPOST /api/quotes/request [32m201[0m 42.516 ms - 338[0m
+[0mGET /api/products/stats [33m403[0m 0.685 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.585 ms - 43[0m
+[0mGET /api/products/mine? [33m403[0m 1.693 ms - 43[0m
+[0mGET /api/auth/me [36m304[0m 45.221 ms - -[0m
+[0mGET /api/products/mine? [33m403[0m 0.398 ms - 43[0m
+[0mGET /api/auth/me [36m304[0m 8.047 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 54.656 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 19.072 ms - -[0m
+[0mGET /api/bookings/mine?tab=new [36m304[0m 10.209 ms - -[0m
+[0mGET /api/bookings/mine?tab=completed [36m304[0m 12.535 ms - -[0m
+[0mGET /api/bookings/mine?tab=booking [36m304[0m 14.612 ms - -[0m
+[0mGET /api/bookings/mine?tab=active [36m304[0m 16.574 ms - -[0m
+[0mGET /api/products/catalog?limit=1 [36m304[0m 15.249 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 14.358 ms - -[0m
+[0mGET /api/quotes/mine [32m200[0m 29.554 ms - 1988[0m
+[0mGET /api/auth/me [36m304[0m 11.551 ms - -[0m
+[0mGET /api/quotes/mine [36m304[0m 26.353 ms - -[0m
+[0mPOST /api/auth/register [32m201[0m 738.972 ms - 675[0m
+[0mGET /api/auth/me [32m200[0m 9.027 ms - 224[0m
+[0mGET /api/auth/me [36m304[0m 8.382 ms - -[0m
+[0mGET /api/bookings/mine?tab=new [36m304[0m 16.256 ms - -[0m
+[0mGET /api/bookings/mine?tab=completed [36m304[0m 52.161 ms - -[0m
+[0mGET /api/products/catalog?limit=1 [36m304[0m 102.208 ms - -[0m
+[0mGET /api/bookings/mine?tab=booking [36m304[0m 120.697 ms - -[0m
+[0mGET /api/bookings/mine?tab=active [36m304[0m 146.714 ms - -[0m
+[0mPOST /api/auth/register [32m201[0m 626.878 ms - 748[0m
+[0mGET /api/auth/me [32m200[0m 7.312 ms - 252[0m
+[0mGET /api/auth/me [36m304[0m 8.330 ms - -[0m
+[0mGET /api/suppliers/me [32m200[0m 6.977 ms - 402[0m
+[0mGET /api/products/stats [32m200[0m 123.092 ms - 89[0m
+[0mGET /api/bookings/supplier [32m200[0m 133.891 ms - 30[0m
+[0mPOST /api/auth/register [32m201[0m 694.174 ms - 654[0m
+[0mGET /api/auth/me [32m200[0m 7.716 ms - 211[0m
+[0mGET /api/auth/me [36m304[0m 6.862 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.343 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.460 ms - 43[0m
+[0mGET /api/bookings/supplier [32m200[0m 24.390 ms - 2849[0m
+[0mGET /api/auth/me [36m304[0m 17.406 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.299 ms - -[0m
+[0mGET /api/bookings/supplier [36m304[0m 8.290 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.540 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.580 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.544 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.315 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 9.193 ms - -[0m
+[0mPOST /api/auth/login [32m200[0m 581.001 ms - 675[0m
+[0mGET /api/auth/me [32m200[0m 10.695 ms - 224[0m
+[0mGET /api/auth/me [36m304[0m 11.575 ms - -[0m
+[0mGET /api/bookings/mine?tab=booking [36m304[0m 9.999 ms - -[0m
+[0mGET /api/bookings/mine?tab=completed [36m304[0m 15.169 ms - -[0m
+[0mGET /api/products/catalog?limit=1 [36m304[0m 44.963 ms - -[0m
+[0mGET /api/bookings/mine?tab=active [36m304[0m 108.191 ms - -[0m
+[0mGET /api/bookings/mine?tab=new [36m304[0m 109.735 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.416 ms - -[0m
+[0mGET /api/products/catalog?limit=30 [36m304[0m 9.475 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.060 ms - -[0m
+[0mGET /api/products/catalog?limit=30 [36m304[0m 8.586 ms - -[0m
+[0mPOST /api/quotes/request [32m201[0m 74.783 ms - 338[0m
+[0mPOST /api/auth/login [32m200[0m 588.920 ms - 654[0m
+[0mGET /api/auth/me [32m200[0m 7.344 ms - 211[0m
+[0mGET /api/auth/me [36m304[0m 8.046 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.615 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.187 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 8.174 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.392 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.871 ms - -[0m
+[0mGET /api/bookings/supplier [36m304[0m 8.298 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.321 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 9.368 ms - -[0m
+[0mGET /api/products/stats [33m403[0m 0.300 ms - 43[0m
+[0mGET /api/suppliers/me [33m403[0m 0.250 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 8.683 ms - -[0m
+[0mGET /api/products/stats [33m403[0m 0.538 ms - 43[0m
+[0mGET /api/products/mine? [33m403[0m 0.635 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.799 ms - 43[0m
+[0mGET /api/products/mine? [33m403[0m 0.458 ms - 43[0m
+[0mGET /api/auth/me [36m304[0m 11.241 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.125 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.259 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.407 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.625 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.293 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 8.851 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.160 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.338 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.486 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 9.815 ms - -[0m
+[0mPOST /api/quotes/request [33m403[0m 0.739 ms - 43[0m
+[0mPOST /api/quotes/request [33m403[0m 1.765 ms - 43[0m
+[0mGET /api/auth/me [36m304[0m 8.020 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.361 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.270 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 9.865 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 9.798 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.701 ms - -[0m
+[0mGET /api/bookings/supplier [36m304[0m 8.918 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.193 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 7.475 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.351 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.331 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 8.245 ms - -[0m
+Error: Invalid credentials
+    at Object.login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/services/auth.service.js:57:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/controllers/auth.controller.js:27:49) {
+  statusCode: 401
+}
+[0mPOST /api/auth/login [33m401[0m 14.832 ms - 49[0m
+Error: Invalid credentials
+    at Object.login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/services/auth.service.js:57:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/controllers/auth.controller.js:27:49) {
+  statusCode: 401
+}
+[0mPOST /api/auth/login [33m401[0m 12.162 ms - 49[0m
+Error: Invalid credentials
+    at Object.login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/services/auth.service.js:57:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/controllers/auth.controller.js:27:49) {
+  statusCode: 401
+}
+[0mPOST /api/auth/login [33m401[0m 11.385 ms - 49[0m
+Error: Invalid credentials
+    at Object.login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/services/auth.service.js:57:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/controllers/auth.controller.js:27:49) {
+  statusCode: 401
+}
+[0mPOST /api/auth/login [33m401[0m 12.621 ms - 49[0m
+Error: Invalid credentials
+    at Object.login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/services/auth.service.js:57:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/controllers/auth.controller.js:27:49) {
+  statusCode: 401
+}
+[0mPOST /api/auth/login [33m401[0m 128.992 ms - 49[0m
+Error: Email already registered
+    at Object.register (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/services/auth.service.js:12:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async register (/Users/parasmanibhattarai/Desktop/HireHub/backend/src/controllers/auth.controller.js:20:49) {
+  statusCode: 409
+}
+[0mPOST /api/auth/register [33m409[0m 10.412 ms - 54[0m
+[0mPOST /api/auth/login [32m200[0m 588.145 ms - 654[0m
+[0mGET /api/auth/me [36m304[0m 7.793 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 9.500 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.362 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.233 ms - 43[0m
+[0mGET /api/bookings/supplier [32m200[0m 11.178 ms - 30[0m
+[0mGET /api/auth/me [36m304[0m 8.254 ms - -[0m
+[0mGET /api/products/catalog?limit=30 [32m200[0m 134.044 ms - 57[0m
+[0mGET /api/auth/me [36m304[0m 40.990 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 8.373 ms - -[0m
+[0mGET /api/suppliers/me [33m403[0m 0.306 ms - 43[0m
+[0mGET /api/products/stats [33m403[0m 0.175 ms - 43[0m
+[0mGET /api/bookings/supplier [36m304[0m 7.476 ms - -[0m
